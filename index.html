@@ -3,46 +3,815 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Márcia Santos | Contabilidade e orientação para MEI, IR e aposentadoria</title>
+    <title>Márcia Santos | Contabilidade, orientação e organização</title>
     <meta
       name="description"
-      content="Landing page profissional para captação de clientes em MEI, Imposto de Renda, aposentadoria e certificado digital."
+      content="Atendimento para MEI, Imposto de Renda, aposentadoria, certificado digital e demandas contábeis com uma abordagem clara, humana e responsável."
     />
     <meta
       name="keywords"
-      content="contadora, contabilidade, mei, imposto de renda, aposentadoria, certificado digital"
+      content="contadora, administradora, MEI, imposto de renda, aposentadoria, certificado digital, obrigações fiscais"
     />
     <meta name="robots" content="index,follow" />
-    <meta name="theme-color" content="#16342c" />
+    <meta name="theme-color" content="#1b3a5e" />
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="Márcia Santos | Contabilidade e orientação para MEI, IR e aposentadoria"
+      content="Márcia Santos | Contabilidade, orientação e organização"
     />
     <meta
       property="og:description"
-      content="Atendimento claro e humano para organizar MEI, Imposto de Renda, aposentadoria e certificado digital."
+      content="Atendimento contábil e administrativo para pessoas físicas, MEIs e pequenos empreendedores com clareza, organização e responsabilidade."
     />
     <meta property="og:locale" content="pt_BR" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Márcia Santos | Contabilidade e orientação para MEI, IR e aposentadoria"
+      content="Márcia Santos | Contabilidade, orientação e organização"
     />
     <meta
       name="twitter:description"
-      content="Atendimento claro e humano para organizar MEI, Imposto de Renda, aposentadoria e certificado digital."
+      content="Atendimento contábil e administrativo para pessoas físicas, MEIs e pequenos empreendedores com clareza, organização e responsabilidade."
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./script.js"></script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div class="page-noise" aria-hidden="true"></div>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="container">
+        <div class="nav-shell">
+          <a class="brand" href="#topo" aria-label="Ir para o topo">
+            <span class="brand-mark">M</span>
+            <span class="brand-copy">
+              <strong>Márcia Santos</strong>
+              <span>Contadora e administradora</span>
+            </span>
+          </a>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Abrir navegação"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="site-nav" id="site-nav">
+            <a href="#servicos">Serviços</a>
+            <a href="#metodo">Como funciona</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+            <a
+              class="nav-cta"
+              href="#contato"
+              data-whatsapp-link
+              data-message="Olá, Márcia! Vim pela sua página e gostaria de uma orientação sobre minha situação."
+            >
+              Falar no WhatsApp
+            </a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero-section" id="topo">
+        <div class="container">
+          <div class="hero-panel">
+            <div class="hero-grid">
+              <div class="hero-copy reveal" data-reveal="up">
+                <div class="eyebrow-badge">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 2 4 5v6c0 5.1 3.4 9.7 8 11 4.6-1.3 8-5.9 8-11V5l-8-3Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                  Atendimento contábil e administrativo com clareza e responsabilidade
+                </div>
+
+                <h1>
+                  Contabilidade, orientação e organização para cuidar melhor da sua
+                  vida financeira e das suas obrigações.
+                </h1>
+
+                <p class="hero-text">
+                  Atendimento para MEI, Imposto de Renda, aposentadoria, certificado
+                  digital e demandas contábeis com uma abordagem clara, humana e
+                  responsável.
+                </p>
+
+                <div class="hero-actions">
+                  <a
+                    class="button button-primary"
+                    href="#contato"
+                    data-whatsapp-link
+                    data-message="Olá, Márcia! Vim pela sua página e gostaria de uma orientação sobre minha situação."
+                  >
+                    Falar com a Márcia pelo WhatsApp
+                  </a>
+                  <a class="button button-secondary" href="#contato">
+                    Solicitar orientação
+                  </a>
+                </div>
+
+                <div class="hero-points">
+                  <article>
+                    <strong>MEI e pequeno empreendedor</strong>
+                    <p>
+                      Apoio para organização, regularização e rotina de obrigações do
+                      negócio.
+                    </p>
+                  </article>
+                  <article>
+                    <strong>Imposto de Renda</strong>
+                    <p>
+                      Orientação para reunir informações e conduzir a declaração com
+                      mais segurança.
+                    </p>
+                  </article>
+                  <article>
+                    <strong>Aposentadoria e orientação previdenciária</strong>
+                    <p>
+                      Leitura inicial do cenário para entender documentos, contribuições
+                      e próximos passos.
+                    </p>
+                  </article>
+                </div>
+              </div>
+
+              <aside class="hero-visual reveal" data-reveal="left">
+                <div class="portrait-stage">
+                  <div class="portrait-card">
+                    <div class="portrait-frame">
+                      <img
+                        src="./assets/marcia-portrait.jpg"
+                        alt="Márcia Santos, contadora e administradora"
+                        loading="eager"
+                      />
+                    </div>
+
+                    <div class="portrait-copy">
+                      <div class="portrait-heading">
+                        <strong>Márcia Santos</strong>
+                        <span>Contadora e administradora</span>
+                      </div>
+
+                      <p>
+                        Atendimento para pessoas físicas, MEIs e pequenos empreendedores
+                        que buscam mais clareza para lidar com documentos, obrigações e
+                        organização financeira.
+                      </p>
+
+                      <div class="portrait-notes">
+                        <span>MEI</span>
+                        <span>IR</span>
+                        <span>Obrigações fiscais</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="floating-card floating-card-top">
+                    <small>Atendimento próximo</small>
+                    <strong>Clareza para entender sua situação</strong>
+                  </div>
+
+                  <div class="floating-card floating-card-bottom">
+                    <small>Organização</small>
+                    <strong>Mais segurança no primeiro contato</strong>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip">
+        <div class="container">
+          <div class="trust-shell reveal" data-reveal="up">
+            <span>Clareza</span>
+            <span>Atendimento humanizado</span>
+            <span>Organização</span>
+            <span>Responsabilidade</span>
+            <span>Confiança</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services-section" id="servicos">
+        <div class="container">
+          <div class="section-heading reveal" data-reveal="up">
+            <span class="eyebrow">Serviços</span>
+            <span class="gold-line"></span>
+            <h2>
+              Atendimento para quem precisa de apoio, organização e orientação
+              responsável
+            </h2>
+            <p>
+              Serviços voltados a pessoas físicas, MEIs e pequenos empreendedores que
+              precisam entender pendências, regularizar situações e cuidar melhor de
+              suas obrigações.
+            </p>
+          </div>
+
+          <div class="card-grid four-columns">
+            <article class="card service-card reveal" data-reveal="up">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M9 7V5a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v2h4a2 2 0 0 1 2 2v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a2 2 0 0 1 2-2h4Zm2 0h2V5a1 1 0 1 0-2 0v2Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <h3>Atendimento para MEI</h3>
+              <p>
+                Apoio na abertura, regularização, DAS, documentos e rotina
+                administrativa do microempreendedor individual.
+              </p>
+              <strong>Mais clareza para manter o MEI organizado.</strong>
+            </article>
+
+            <article class="card service-card reveal" data-reveal="up" data-delay="80">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm8 1.5V8h4.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M8 12h8M8 16h8" fill="none" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </div>
+              <h3>Imposto de Renda</h3>
+              <p>
+                Apoio na organização de documentos, conferência de informações e
+                encaminhamento da declaração com mais segurança.
+              </p>
+              <strong>Menos insegurança e mais organização no processo.</strong>
+            </article>
+
+            <article class="card service-card reveal" data-reveal="up" data-delay="160">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 3 4 7v4c0 5.2 3.4 9.9 8 11 4.6-1.1 8-5.8 8-11V7l-8-4Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M8 12h8M12 8v8" fill="none" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </div>
+              <h3>Aposentadoria e orientação previdenciária</h3>
+              <p>
+                Orientação inicial para entender contribuições, documentos, pendências
+                e próximos passos relacionados à aposentadoria.
+              </p>
+              <strong>Mais entendimento sobre seu cenário previdenciário.</strong>
+            </article>
+
+            <article class="card service-card reveal" data-reveal="up" data-delay="240">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M7 11V8a5 5 0 0 1 10 0v3m-8 0h6a2 2 0 0 1 2 2v6H7v-6a2 2 0 0 1 2-2Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Certificado digital e obrigações fiscais</h3>
+              <p>
+                Apoio para entender o uso do certificado digital e organizar demandas
+                ligadas a obrigações fiscais do dia a dia.
+              </p>
+              <strong>Mais praticidade para lidar com rotinas e documentos.</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section premium-showcase">
+        <div class="container">
+          <div class="showcase-grid">
+            <article class="showcase-card showcase-main reveal" data-reveal="up">
+              <span class="eyebrow">Benefícios do atendimento</span>
+              <h2>Um atendimento pensado para trazer mais clareza, organização e confiança</h2>
+              <ul class="showcase-list">
+                <li>Linguagem acessível para explicar processos, documentos e pendências.</li>
+                <li>Apoio para reunir informações e entender o que precisa ser feito.</li>
+                <li>Atendimento próximo para pessoas físicas, MEIs e pequenos empreendedores.</li>
+                <li>Orientação responsável para lidar com obrigações fiscais e previdenciárias.</li>
+              </ul>
+            </article>
+
+            <article class="showcase-card reveal" data-reveal="up" data-delay="80">
+              <span class="metric-label">Atendimento</span>
+              <strong>Mais proximidade</strong>
+              <p>
+                Você fala com a Márcia de forma direta, com atenção ao seu contexto e
+                às suas dúvidas.
+              </p>
+            </article>
+
+            <article class="showcase-card reveal" data-reveal="up" data-delay="160">
+              <span class="metric-label">Organização</span>
+              <strong>Mais segurança</strong>
+              <p>
+                O objetivo é ajudar você a visualizar melhor sua situação e seguir com
+                mais clareza.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section methodology-section" id="metodo">
+        <div class="container">
+          <div class="soft-panel">
+            <div class="section-heading reveal" data-reveal="up">
+              <span class="eyebrow">Como funciona</span>
+              <span class="gold-line"></span>
+              <h2>Um processo simples para iniciar o atendimento com mais segurança</h2>
+              <p>
+                O primeiro contato é pensado para ser objetivo e acolhedor, facilitando
+                o entendimento do seu caso antes dos próximos passos.
+              </p>
+            </div>
+
+            <div class="timeline-grid">
+              <article class="timeline-card reveal" data-reveal="up">
+                <span class="timeline-number">01</span>
+                <h3>Você explica sua necessidade</h3>
+                <p>
+                  Envie sua dúvida pelo WhatsApp ou pelo formulário, informando o
+                  assunto e um resumo do que precisa.
+                </p>
+              </article>
+
+              <article class="timeline-card reveal" data-reveal="up" data-delay="100">
+                <span class="timeline-number">02</span>
+                <h3>A Márcia analisa o cenário</h3>
+                <p>
+                  As informações iniciais são organizadas para entender pendências,
+                  documentos e o tipo de orientação mais adequado.
+                </p>
+              </article>
+
+              <article class="timeline-card reveal" data-reveal="up" data-delay="200">
+                <span class="timeline-number">03</span>
+                <h3>Você recebe orientação</h3>
+                <p>
+                  A conversa segue com mais clareza sobre o que precisa ser feito,
+                  quais informações podem ser necessárias e como continuar o
+                  atendimento.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="sobre">
+        <div class="container">
+          <div class="about-grid">
+            <article class="about-main reveal" data-reveal="up">
+              <span class="eyebrow">Sobre a Márcia</span>
+              <h2>
+                Márcia Santos é Contadora e Administradora, com atuação voltada a
+                pessoas físicas, MEIs e pequenos empreendedores.
+              </h2>
+              <p>
+                Seu trabalho reúne atendimento contábil e administrativo, apoio na
+                organização de documentos, orientação previdenciária e acompanhamento
+                de demandas ligadas a obrigações fiscais. Também está em formação em
+                Direito e possui pós-graduação em áreas relacionadas ao Direito
+                Empresarial, Previdenciário, Trabalhista e Tributário, ampliando sua
+                visão técnica do atendimento.
+              </p>
+
+              <div class="expectation-box">
+                <strong>Formação e atuação</strong>
+                <ul>
+                  <li>Atendimento contábil e administrativo com linguagem clara e responsável.</li>
+                  <li>Apoio para organização, regularização e entendimento de obrigações.</li>
+                  <li>Formação contínua para lidar com demandas com mais critério e visão ampla.</li>
+                </ul>
+              </div>
+
+              <a
+                class="inline-link"
+                href="#contato"
+                data-whatsapp-link
+                data-message="Olá, Márcia! Vim pela sua página e gostaria de tirar uma dúvida sobre meu caso."
+              >
+                Tirar minha dúvida pelo WhatsApp
+              </a>
+            </article>
+
+            <div class="about-side">
+              <article class="card reveal" data-reveal="left">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M20 7 9 18l-5-5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <h3>Atendimento humanizado</h3>
+                <p>
+                  Comunicação simples, próxima e respeitosa para explicar cada etapa do
+                  atendimento.
+                </p>
+              </article>
+
+              <article class="card reveal" data-reveal="left" data-delay="100">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M6 3h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2V5a2 2 0 0 1 2-2Z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <h3>Organização e regularização</h3>
+                <p>
+                  Apoio para colocar documentos, obrigações e pendências em ordem com
+                  mais clareza.
+                </p>
+              </article>
+
+              <article class="card reveal" data-reveal="left" data-delay="200">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M5 6h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H9l-5 4V8a2 2 0 0 1 2-2Z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <h3>Formação contínua</h3>
+                <p>
+                  Experiência em contabilidade e administração, com estudos contínuos
+                  em áreas correlatas ao Empresarial, Previdenciário, Trabalhista e
+                  Tributário.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contato">
+        <div class="container">
+          <div class="contact-grid">
+            <article class="contact-copy card reveal" data-reveal="up">
+              <span class="eyebrow">Contato</span>
+              <span class="gold-line"></span>
+              <h2>Solicite orientação para entender melhor sua situação</h2>
+              <p>
+                Preencha o formulário para iniciar o contato sobre MEI, Imposto de
+                Renda, aposentadoria, certificado digital ou outras demandas contábeis
+                e administrativas.
+              </p>
+
+              <div class="contact-bullets">
+                <div>
+                  <strong>Contato mais objetivo</strong>
+                  <p>
+                    Ao preencher o formulário, você já informa o assunto e resume sua
+                    necessidade.
+                  </p>
+                </div>
+                <div>
+                  <strong>Continuidade pelo WhatsApp</strong>
+                  <p>
+                    A conversa segue com mais contexto para facilitar o atendimento
+                    inicial.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <form
+              class="contact-form card reveal"
+              id="contact-form"
+              novalidate
+              data-reveal="up"
+              data-delay="120"
+            >
+              <div class="field-grid">
+                <label class="field field-full">
+                  <span>Nome completo</span>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    maxlength="120"
+                    placeholder="Como você gostaria de ser chamado"
+                  />
+                  <small class="error-message" data-error-for="name"></small>
+                </label>
+
+                <label class="field">
+                  <span>WhatsApp</span>
+                  <input
+                    id="whatsapp"
+                    name="whatsapp"
+                    type="text"
+                    maxlength="20"
+                    placeholder="(00) 00000-0000"
+                  />
+                  <small class="error-message" data-error-for="whatsapp"></small>
+                </label>
+
+                <label class="field">
+                  <span>Cidade</span>
+                  <input
+                    id="city"
+                    name="city"
+                    type="text"
+                    maxlength="80"
+                    placeholder="Sua cidade"
+                  />
+                  <small class="error-message" data-error-for="city"></small>
+                </label>
+
+                <label class="field field-full">
+                  <span>Assunto principal</span>
+                  <select id="subject" name="subject">
+                    <option value="">Selecione um assunto</option>
+                    <option value="MEI">MEI</option>
+                    <option value="Imposto de Renda">Imposto de Renda</option>
+                    <option value="Aposentadoria">Aposentadoria</option>
+                    <option value="Certificado digital">Certificado digital</option>
+                    <option value="Consultoria administrativa">
+                      Consultoria administrativa
+                    </option>
+                    <option value="Outro assunto">Outro assunto</option>
+                  </select>
+                  <small class="error-message" data-error-for="subject"></small>
+                </label>
+
+                <label class="field field-full">
+                  <span>Resumo do que você precisa</span>
+                  <textarea
+                    id="details"
+                    name="details"
+                    rows="5"
+                    maxlength="500"
+                    placeholder="Explique rapidamente sua dúvida, pendência ou objetivo."
+                  ></textarea>
+                  <small class="error-message" data-error-for="details"></small>
+                </label>
+              </div>
+
+              <label class="consent-field">
+                <input id="consent" name="consent" type="checkbox" />
+                <span>
+                  Autorizo o contato para retorno sobre o atendimento solicitado.
+                </span>
+              </label>
+              <small class="error-message" data-error-for="consent"></small>
+
+              <div class="form-alert" id="form-alert" hidden></div>
+
+              <button class="button button-primary form-submit" type="submit">
+                Falar com a Márcia pelo WhatsApp
+              </button>
+
+              <p class="privacy-note">
+                Seus dados são usados apenas para iniciar o atendimento informado.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <div class="container">
+          <div class="soft-panel">
+            <div class="section-heading reveal" data-reveal="up">
+              <span class="eyebrow">Perguntas frequentes</span>
+              <span class="gold-line"></span>
+              <h2>Tire suas dúvidas antes de entrar em contato</h2>
+              <p>
+                Algumas respostas para ajudar você a entender melhor como funciona o
+                atendimento.
+              </p>
+            </div>
+
+            <div class="faq-list">
+              <article class="faq-item is-open reveal" data-reveal="up">
+                <button class="faq-trigger" type="button" aria-expanded="true">
+                  <span>O atendimento inicial é feito pelo WhatsApp?</span>
+                  <span class="faq-symbol" aria-hidden="true">−</span>
+                </button>
+                <div class="faq-panel">
+                  <p>
+                    Sim. O primeiro contato pode começar pelo WhatsApp, com uma
+                    conversa inicial para entender sua necessidade e orientar os
+                    próximos passos.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item reveal" data-reveal="up" data-delay="80">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  <span>A Márcia atende apenas MEI?</span>
+                  <span class="faq-symbol" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>
+                    Não. O atendimento também pode envolver pessoas físicas, pequenos
+                    empreendedores, Imposto de Renda, certificado digital, organização
+                    de obrigações fiscais e orientação previdenciária.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item reveal" data-reveal="up" data-delay="160">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  <span>A Márcia presta serviços jurídicos?</span>
+                  <span class="faq-symbol" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>
+                    Não. O atendimento apresentado nesta página é contábil e
+                    administrativo. A formação em Direito e as pós-graduações ampliam
+                    sua visão técnica, mas isso não significa prestação de serviços
+                    advocatícios.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item reveal" data-reveal="up" data-delay="240">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  <span>Posso entrar em contato mesmo sem todos os documentos?</span>
+                  <span class="faq-symbol" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel" hidden>
+                  <p>
+                    Sim. No primeiro contato você pode explicar sua situação e sua
+                    dúvida. A necessidade de documentos é alinhada de acordo com cada
+                    caso.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="reveal" data-reveal="up">
+          <div class="footer-brand">
+            <span class="brand-mark">M</span>
+            <div class="brand-copy">
+              <strong>Márcia Santos</strong>
+              <span>Contadora e administradora</span>
+            </div>
+          </div>
+          <p class="footer-text">
+            Atendimento contábil e administrativo para quem busca mais clareza,
+            organização e segurança no cuidado com suas obrigações.
+          </p>
+        </div>
+
+        <div class="reveal" data-reveal="up" data-delay="80">
+          <span class="footer-title">Navegação</span>
+          <nav class="footer-links">
+            <a href="#servicos">Serviços</a>
+            <a href="#metodo">Como funciona</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+          </nav>
+        </div>
+
+        <div class="reveal" data-reveal="up" data-delay="160">
+          <span class="footer-title">Conectar</span>
+          <div class="social-links">
+            <a
+              href="#contato"
+              aria-label="WhatsApp"
+              data-whatsapp-link
+              data-message="Olá, Márcia! Vim pela sua página e gostaria de uma orientação sobre minha situação."
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20 12a8 8 0 0 1-11.63 7.11L4 20l.93-4.2A8 8 0 1 1 20 12Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9.2 9.7c.3-.7.5-.8.7-.8h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.2.1.2.1.4 0 .6l-.4.5c-.2.2-.3.4-.1.7.3.6 1.2 1.9 2.8 2.6.3.1.5.1.7-.1l.6-.7c.2-.2.4-.2.7-.1l2 .9c.3.1.5.3.4.6 0 .3-.3 1.4-.9 1.8-.6.4-1.4.4-2 .2-.6-.2-1.4-.5-2.4-1.1-1.7-1-2.8-2.2-3.5-3.2-.7-.9-1.2-1.9-1.3-2.5-.1-.6-.1-1.3.3-1.9Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram" data-social="instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="3"
+                  y="3"
+                  width="18"
+                  height="18"
+                  rx="5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+              </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" data-social="linkedin">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7 9v8M7 6.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM12 17V9h4a3 3 0 0 1 3 3v5M12 12a3 3 0 0 1 3-3"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span id="current-year"></span> Márcia Santos.</p>
+        <p>Atendimento para pessoas físicas, MEIs e pequenos empreendedores.</p>
+      </div>
+    </footer>
+
+    <a
+      class="floating-whatsapp"
+      href="#contato"
+      data-whatsapp-link
+      data-message="Olá, Márcia! Vim pela sua página e gostaria de uma orientação sobre minha situação."
+      aria-label="Tirar minha dúvida pelo WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M20 12a8 8 0 0 1-11.63 7.11L4 20l.93-4.2A8 8 0 1 1 20 12Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+      <span>Tirar minha dúvida</span>
+    </a>
   </body>
 </html>
