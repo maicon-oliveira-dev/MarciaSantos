@@ -1,0 +1,193 @@
+@import "tailwindcss" source(none);
+@source "../src";
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+}
+
+:root {
+  --radius: 1rem;
+
+  --background: oklch(0.97 0.012 92);
+  --foreground: oklch(0.25 0.03 170);
+
+  --card: oklch(0.995 0.004 95);
+  --card-foreground: oklch(0.25 0.03 170);
+
+  --primary: oklch(0.33 0.05 171);
+  --primary-foreground: oklch(0.98 0.004 100);
+
+  --secondary: oklch(0.94 0.015 95);
+  --secondary-foreground: oklch(0.28 0.03 170);
+
+  --muted: oklch(0.92 0.01 95);
+  --muted-foreground: oklch(0.5 0.02 170);
+
+  --accent: oklch(0.9 0.03 85);
+  --accent-foreground: oklch(0.24 0.03 170);
+
+  --border: oklch(0.86 0.014 95);
+  --input: oklch(0.89 0.012 95);
+  --ring: oklch(0.64 0.06 170);
+
+  --gold: oklch(0.73 0.11 76);
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background:
+      radial-gradient(circle at top left, color-mix(in oklab, var(--gold) 10%, transparent), transparent 30%),
+      linear-gradient(180deg, oklch(0.975 0.01 95) 0%, oklch(0.952 0.012 90) 100%);
+    color: var(--color-foreground);
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--gold) 45%, white);
+    color: var(--color-primary);
+  }
+}
+
+@layer utilities {
+  .section-shell {
+    @apply mx-auto max-w-6xl px-6;
+  }
+
+  .eyebrow {
+    @apply text-xs uppercase tracking-[0.26em] text-gold;
+  }
+
+  .section-title {
+    @apply mt-4 text-3xl leading-tight md:text-5xl;
+  }
+
+  .section-copy {
+    @apply mt-4 max-w-2xl text-base leading-7 text-muted-foreground md:text-lg;
+  }
+
+  .panel {
+    @apply rounded-[1.75rem] border border-border/80 bg-card/92 shadow-[0_24px_70px_-34px_rgba(15,51,40,0.35)] backdrop-blur;
+  }
+
+  .hero-surface {
+    background:
+      radial-gradient(circle at top right, color-mix(in oklab, var(--gold) 16%, transparent), transparent 34%),
+      linear-gradient(180deg, oklch(0.31 0.05 171) 0%, oklch(0.22 0.03 171) 100%);
+  }
+
+  .soft-surface {
+    background:
+      radial-gradient(circle at bottom left, color-mix(in oklab, var(--gold) 12%, transparent), transparent 28%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.58) 0%, rgba(255, 255, 255, 0.9) 100%);
+  }
+
+  .grid-overlay {
+    background-image:
+      linear-gradient(color-mix(in oklab, var(--gold) 24%, transparent) 1px, transparent 1px),
+      linear-gradient(90deg, color-mix(in oklab, var(--gold) 24%, transparent) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  .gold-line {
+    height: 2px;
+    width: 68px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+  }
+
+  .link-hover {
+    @apply transition-colors duration-200 hover:text-gold;
+  }
+
+  .cta-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 font-semibold text-primary transition duration-200 hover:-translate-y-0.5 hover:brightness-105;
+  }
+
+  .cta-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-primary-foreground/20 px-6 py-3.5 font-medium text-primary-foreground transition duration-200 hover:bg-primary-foreground/10;
+  }
+
+  .input-shell {
+    @apply mt-2 w-full rounded-2xl border border-border bg-white/85 px-4 py-3 text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-4 focus:ring-ring/15;
+  }
+
+  .fade-up {
+    animation: fade-up 600ms ease both;
+  }
+
+  .fade-up-delay {
+    animation: fade-up 700ms 90ms ease both;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
